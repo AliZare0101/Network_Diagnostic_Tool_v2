@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="assets/network-diagnostic-banner.png" alt="Network Diagnostic Tool banner" width="100%">
-
+<img src="network-diagnostic-banner.png" alt="Network Diagnostic Tool banner" width="100%">
 # Network Diagnostic Tool
 
 A Python-based command-line utility for basic network diagnostics.
